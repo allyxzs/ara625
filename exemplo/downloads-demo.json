@@ -1,0 +1,139 @@
+{
+  "agora": "2026-12-15T12:00:00Z",
+  "arquivos": [
+    {
+      "nome": "relatorio-dezembro.pdf",
+      "tamanho": 204800,
+      "modificado": "2026-12-10T09:00:00Z"
+    },
+    {
+      "nome": "contrato-aluguel.pdf",
+      "tamanho": 153600,
+      "modificado": "2026-11-02T09:00:00Z"
+    },
+    {
+      "nome": "orcamento-2026.xlsx",
+      "tamanho": 51200,
+      "modificado": "2026-12-01T09:00:00Z"
+    },
+    {
+      "nome": "planilha-notas.csv",
+      "tamanho": 8192,
+      "modificado": "2026-12-05T09:00:00Z"
+    },
+    {
+      "nome": "foto-praia.jpg",
+      "tamanho": 3145728,
+      "modificado": "2026-12-12T09:00:00Z"
+    },
+    {
+      "nome": "captura-tela.png",
+      "tamanho": 524288,
+      "modificado": "2026-12-13T09:00:00Z"
+    },
+    {
+      "nome": "instalador-editor.dmg",
+      "tamanho": 104857600,
+      "modificado": "2026-10-20T09:00:00Z"
+    },
+    {
+      "nome": "backup-fotos.zip",
+      "tamanho": 20971520,
+      "modificado": "2026-09-15T09:00:00Z"
+    },
+    {
+      "nome": "musica-ensaio.mp3",
+      "tamanho": 6291456,
+      "modificado": "2026-12-08T09:00:00Z"
+    },
+    {
+      "nome": "video-aula.mp4",
+      "tamanho": 73400320,
+      "modificado": "2026-12-09T09:00:00Z"
+    },
+    {
+      "nome": "orcamento-viagem.pdf",
+      "tamanho": 102400,
+      "modificado": "2026-12-03T09:00:00Z"
+    },
+    {
+      "nome": "copia/relatorio-dezembro.pdf",
+      "tamanho": 204800,
+      "modificado": "2026-12-10T10:00:00Z"
+    },
+    {
+      "nome": "arquivo-misterioso.xyz",
+      "tamanho": 1234,
+      "modificado": "2026-12-14T09:00:00Z"
+    },
+    {
+      "nome": "nota-antiga.txt",
+      "tamanho": 2048,
+      "modificado": "2025-01-10T09:00:00Z"
+    }
+  ],
+  "regras": [
+    {
+      "nome": "Financeiro",
+      "nomeContem": "orcamento",
+      "destino": "Financeiro/{ano}",
+      "prioridade": 30
+    },
+    {
+      "nome": "Arquivo morto",
+      "idadeDiasMin": 365,
+      "destino": "Arquivo morto/{ano}",
+      "prioridade": 20
+    },
+    {
+      "nome": "Documentos por ano",
+      "extensoes": [
+        "pdf",
+        "txt",
+        "md",
+        "docx"
+      ],
+      "destino": "Documentos/{ano}",
+      "prioridade": 10
+    },
+    {
+      "nome": "Planilhas",
+      "extensoes": [
+        "xlsx",
+        "csv",
+        "ods"
+      ],
+      "destino": "Planilhas/{ano}",
+      "prioridade": 10
+    },
+    {
+      "nome": "Mídia",
+      "extensoes": [
+        "jpg",
+        "png",
+        "mp3",
+        "mp4"
+      ],
+      "destino": "{categoria}/{ano}",
+      "prioridade": 10
+    },
+    {
+      "nome": "Pacotes e instaladores",
+      "extensoes": [
+        "dmg",
+        "exe",
+        "zip"
+      ],
+      "destino": "Instaladores",
+      "prioridade": 10
+    },
+    {
+      "nome": "E-books",
+      "extensoes": [
+        "epub"
+      ],
+      "destino": "Livros",
+      "prioridade": 10
+    }
+  ]
+}
