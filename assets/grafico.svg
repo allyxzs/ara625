@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect width="820" height="460" fill="#f6ead6"/>
+<text x="40" y="52" font-family="Georgia,serif" font-size="28" fill="#43301c">ARA 625 · Arquivos por prateleira</text>
+<text x="40" y="80" font-family="Georgia,serif" font-size="15" fill="#7a5c40">14 arquivos · 200,2 MiB · 1 sem regra · 1 conflito(s)</text>
+<text x="40" y="131" font-family="Georgia,serif" font-size="15" fill="#43301c">Documentos</text>
+<rect x="210" y="112" width="420" height="26" fill="#e6d5b8"/>
+<rect x="210" y="112" width="420" height="26" fill="#7a4a2b"/>
+<text x="645" y="131" font-family="Georgia,serif" font-size="15" fill="#43301c">3 · 550,0 KiB</text>
+<text x="40" y="169" font-family="Georgia,serif" font-size="15" fill="#43301c">Financeiro</text>
+<rect x="210" y="150" width="420" height="26" fill="#e6d5b8"/>
+<rect x="210" y="150" width="280" height="26" fill="#3f7d4e"/>
+<text x="645" y="169" font-family="Georgia,serif" font-size="15" fill="#43301c">2 · 150,0 KiB</text>
+<text x="40" y="207" font-family="Georgia,serif" font-size="15" fill="#43301c">Imagens</text>
+<rect x="210" y="188" width="420" height="26" fill="#e6d5b8"/>
+<rect x="210" y="188" width="280" height="26" fill="#3f6391"/>
+<text x="645" y="207" font-family="Georgia,serif" font-size="15" fill="#43301c">2 · 3,5 MiB</text>
+<text x="40" y="245" font-family="Georgia,serif" font-size="15" fill="#43301c">Instaladores</text>
+<rect x="210" y="226" width="420" height="26" fill="#e6d5b8"/>
+<rect x="210" y="226" width="280" height="26" fill="#b3543f"/>
+<text x="645" y="245" font-family="Georgia,serif" font-size="15" fill="#43301c">2 · 120,0 MiB</text>
+<text x="40" y="283" font-family="Georgia,serif" font-size="15" fill="#43301c">Arquivo morto</text>
+<rect x="210" y="264" width="420" height="26" fill="#e6d5b8"/>
+<rect x="210" y="264" width="140" height="26" fill="#6b4e8e"/>
+<text x="645" y="283" font-family="Georgia,serif" font-size="15" fill="#43301c">1 · 2,0 KiB</text>
+<text x="40" y="321" font-family="Georgia,serif" font-size="15" fill="#43301c">Áudio</text>
+<rect x="210" y="302" width="420" height="26" fill="#e6d5b8"/>
+<rect x="210" y="302" width="140" height="26" fill="#8e6b2e"/>
+<text x="645" y="321" font-family="Georgia,serif" font-size="15" fill="#43301c">1 · 6,0 MiB</text>
+<text x="40" y="359" font-family="Georgia,serif" font-size="15" fill="#43301c">Planilhas</text>
+<rect x="210" y="340" width="420" height="26" fill="#e6d5b8"/>
+<rect x="210" y="340" width="140" height="26" fill="#4e7d7a"/>
+<text x="645" y="359" font-family="Georgia,serif" font-size="15" fill="#43301c">1 · 8,0 KiB</text>
+<text x="40" y="397" font-family="Georgia,serif" font-size="15" fill="#43301c">Sem prateleira</text>
+<rect x="210" y="378" width="420" height="26" fill="#e6d5b8"/>
+<rect x="210" y="378" width="140" height="26" fill="#666666"/>
+<text x="645" y="397" font-family="Georgia,serif" font-size="15" fill="#43301c">1 · 1,2 KiB</text>
+<text x="40" y="435" font-family="Georgia,serif" font-size="15" fill="#43301c">Vídeo</text>
+<rect x="210" y="416" width="420" height="26" fill="#e6d5b8"/>
+<rect x="210" y="416" width="140" height="26" fill="#9c6b8e"/>
+<text x="645" y="435" font-family="Georgia,serif" font-size="15" fill="#43301c">1 · 70,0 MiB</text>
+<text x="40" y="438" font-family="Georgia,serif" font-size="13" fill="#7a5c40">Gerado pelo próprio ara625 (comando grafico), a partir da pasta fictícia da demo.</text>
+</svg>
